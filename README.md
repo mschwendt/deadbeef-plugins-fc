@@ -7,9 +7,8 @@ File content detection for files typically ending with these
 file name extensions:
 
     .tfmx, .tfx, .tfm, .mdat
-
     .fc, .fc13, .fc14, .fc3, .fc4, .smod
-
     .hip, .hipc, .hip7, .mcmd
+    .sog, .soc, .s7g
 
 This plugin strictly requires ``libtfmxaudiodecoder``.

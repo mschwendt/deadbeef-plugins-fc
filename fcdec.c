@@ -33,6 +33,7 @@ DB_functions_t *deadbeef;
 const char *fcdec_exts[] = { "tfmx", "tfm", "tfx", "mdat",
     "fc", "fc13", "fc14", "fc3", "fc4", "smod",
     "hip", "hipc", "hip7", "mcmd",
+    "sog", "soc", "s7g",
 #if TFMXAUDIODECODER_VERSION > 10009
     "dns",
 #endif
@@ -256,6 +257,7 @@ DB_decoder_t fcdec_plugin = {
     ".tfmx, .tfm, .tfx, .mdat\n"
     ".fc, .fc13, .fc14, .fc3, .fc4, .smod\n"
     ".hip, .hipc, .hip7, .mcmd\n"
+    ".sog, .soc, .s7g\n"
 #if TFMXAUDIODECODER_VERSION > 10009
     ".dns\n"
 #endif
